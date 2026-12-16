@@ -21,6 +21,10 @@ I'm interested in software development, gameplay programming and building intera
 
 An academic team project featuring 15 arcade minigames. My contributions focus on gameplay programming and functional testing of three minigames using Unity and C#.
 
+### [Neon Warfare – 2D Action Platformer](https://github.com/yerayfjheaky/NeonWarfare)
+
+An individual academic project developed with Unity 6 and C#, featuring 2D movement, combat, enemy AI, health systems, animations and scene management.
+
 ## Career goals
 
 Currently open to junior software development, web development and game programming opportunities.
