@@ -13,9 +13,14 @@ I'm interested in software development, gameplay programming and building intera
 - C# and Unity
 - Git and GitHub
 - Object-Oriented Programming (OOP)
-- Web Development
+- Web development: Angular, TypeScript, HTML, CSS and Bootstrap
+- Firebase Authentication and RxJS
 
-## Featured project
+## Featured projects
+
+### [BeeLeen – Angular Storefront](https://github.com/yerayfjheaky/BeeLeen)
+
+An individual academic DAW project built with Angular 17, TypeScript, RxJS and Bootstrap. Includes a product catalog, reusable components, client-side routing and configurable Firebase Authentication (demo mode available without Firebase).
 
 ### [Smoothie Criminal – Gameplay Programming](https://github.com/yerayfjheaky/SmoothieCriminal-Gameplay)
 
