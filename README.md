@@ -25,6 +25,14 @@ An academic team project featuring 15 arcade minigames. My contributions focus o
 
 An individual academic project developed with Unity 6 and C#, featuring 2D movement, combat, enemy AI, health systems, animations and scene management.
 
+### [XR4 – VR Target Shooting](https://github.com/yerayfjheaky/xr4yferjim470)
+
+An individual academic VR project built with Unity, C# and Meta XR. Features controller-based shooting, haptic feedback, audio, random target spawning, collision handling and score tracking.
+
+### [XR3 – VR Controller Interaction](https://github.com/yerayfjheaky/xr3yferjim470)
+
+An individual academic exercise exploring Meta XR controller input with `OVRInput`, including light controls and UI feedback.
+
 ## Career goals
 
 Currently open to junior software development, web development and game programming opportunities.
