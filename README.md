@@ -26,6 +26,8 @@ An individual academic DAW project built with Angular 17, TypeScript, RxJS and B
 
 An individual academic DAW project built with Angular 17 and TypeScript. Features a responsive fictional video game catalog, CSS-animated carousel, client-side routing and contact form validation. The portfolio version includes AI-generated original game artwork.
 
+[**Live demo**](https://yerayfjheaky.github.io/PixelVault/)
+
 ### [Smoothie Criminal – Gameplay Programming](https://github.com/yerayfjheaky/SmoothieCriminal-Gameplay)
 
 An academic team project featuring 15 arcade minigames. My contributions focus on gameplay programming and functional testing of three minigames using Unity and C#.
