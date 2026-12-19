@@ -22,6 +22,10 @@ I'm interested in software development, gameplay programming and building intera
 
 An individual academic DAW project built with Angular 17, TypeScript, RxJS and Bootstrap. Includes a product catalog, reusable components, client-side routing and configurable Firebase Authentication (demo mode available without Firebase).
 
+### [PixelVault – Video Game Storefront](https://github.com/yerayfjheaky/PixelVault)
+
+An individual academic DAW project built with Angular 17 and TypeScript. Features a responsive fictional video game catalog, CSS-animated carousel, client-side routing and contact form validation. The portfolio version includes AI-generated original game artwork.
+
 ### [Smoothie Criminal – Gameplay Programming](https://github.com/yerayfjheaky/SmoothieCriminal-Gameplay)
 
 An academic team project featuring 15 arcade minigames. My contributions focus on gameplay programming and functional testing of three minigames using Unity and C#.
